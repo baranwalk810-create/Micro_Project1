@@ -1,0 +1,365 @@
+/* =================================
+   PEACEPOINT - SDG 16 WEBSITE
+   ================================= */
+ 
+/* General Styling */
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fc;
+    color: #263238;
+    line-height: 1.7;
+}
+ 
+section {
+    padding: 80px 10%;
+    scroll-margin-top: 75px;
+}
+ 
+section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #b52b32;
+    margin-bottom: 20px;
+}
+ 
+section > p {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 35px;
+    font-size: 17px;
+    color: #555;
+}
+ 
+/* Navigation Bar */
+ 
+header {
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+ 
+.navbar {
+    min-height: 75px;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+ 
+.logo {
+    font-size: 28px;
+    color: #b52b32;
+    font-weight: bold;
+}
+ 
+.navbar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+ 
+.navbar ul li a {
+    text-decoration: none;
+    color: #263238;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+ 
+.navbar ul li a:hover {
+    color: #b52b32;
+}
+ 
+/* Home / Hero Section */
+ 
+.hero {
+    min-height: 550px;
+    background:
+        linear-gradient(
+            rgba(24, 37, 58, 0.82),
+            rgba(24, 37, 58, 0.82)
+        ),
+        url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1600")
+        center/cover no-repeat;
+ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 10%;
+    color: white;
+}
+ 
+.hero h2 {
+    color: white;
+    font-size: 48px;
+    max-width: 800px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+ 
+.hero p {
+    font-size: 19px;
+    max-width: 750px;
+    margin-bottom: 30px;
+}
+ 
+/* Buttons */
+ 
+.btn {
+    display: inline-block;
+    background-color: #d9363e;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+ 
+.btn:hover {
+    background-color: #a91f29;
+    transform: translateY(-3px);
+}
+ 
+/* Card Containers */
+ 
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+ 
+.card {
+    background-color: white;
+    padding: 30px 22px;
+    text-align: center;
+    border-radius: 12px;
+    border-bottom: 4px solid #d9363e;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+ 
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.13);
+}
+ 
+.card h3 {
+    color: #b52b32;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+ 
+.card p {
+    color: #555;
+    font-size: 15px;
+}
+ 
+/* Human Rights Section */
+ 
+#rights {
+    background-color: #fff0f0;
+}
+ 
+/* Justice Section */
+ 
+#justice {
+    background-color: #ffffff;
+}
+ 
+/* Take Action Section */
+ 
+#action {
+    background-color: #f0f3f8;
+}
+ 
+.action-list {
+    max-width: 750px;
+    margin: 25px auto 0;
+    list-style: none;
+}
+ 
+.action-list li {
+    background-color: white;
+    margin-bottom: 12px;
+    padding: 15px 20px;
+    border-left: 5px solid #d9363e;
+    border-radius: 5px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+ 
+/* Quiz Section */
+ 
+#quiz {
+    background-color: #fff0f0;
+    text-align: center;
+}
+ 
+#quiz .btn {
+    margin-top: 15px;
+}
+ 
+#quiz-result {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #b52b32;
+}
+ 
+/* Contact Section */
+ 
+#contact {
+    background-color: white;
+}
+ 
+form {
+    max-width: 600px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+ 
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+ 
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #d9363e;
+}
+ 
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+ 
+form .btn {
+    align-self: flex-start;
+}
+ 
+#form-message {
+    text-align: center;
+    color: #23834a;
+    margin-top: 15px;
+}
+ 
+/* Footer */
+ 
+footer {
+    background-color: #17253b;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+ 
+footer h3 {
+    font-size: 27px;
+    color: #ff666b;
+    margin-bottom: 10px;
+}
+ 
+footer p {
+    font-size: 14px;
+    margin: 8px 0;
+    color: #e0e5ec;
+}
+ 
+/* Responsive Design - Tablets */
+ 
+@media (max-width: 900px) {
+ 
+    .navbar {
+        justify-content: center;
+    }
+ 
+    .navbar ul {
+        gap: 14px;
+    }
+ 
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+ 
+    .hero h2 {
+        font-size: 38px;
+    }
+}
+ 
+/* Responsive Design - Mobile */
+ 
+@media (max-width: 600px) {
+ 
+    section {
+        padding: 55px 6%;
+    }
+ 
+    .navbar {
+        flex-direction: column;
+    }
+ 
+    .navbar ul {
+        gap: 12px;
+    }
+ 
+    .navbar ul li a {
+        font-size: 13px;
+    }
+ 
+    .hero {
+        min-height: 450px;
+        padding: 50px 7%;
+    }
+ 
+    .hero h2 {
+        font-size: 32px;
+    }
+ 
+    .hero p {
+        font-size: 16px;
+    }
+ 
+    section h2 {
+        font-size: 27px;
+    }
+ 
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+ 
+    .card {
+        padding: 25px 18px;
+    }
+ 
+    form .btn {
+        width: 100%;
+    }
+}
+has context menu
